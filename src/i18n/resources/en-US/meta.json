@@ -1,12 +1,12 @@
 {
-  "siteName": "Alan Vieyra",
-  "ownerName": "Alan Vieyra",
+  "siteName": "Professional Portfolio",
+  "ownerName": "Professional Portfolio",
   "ownerRole": "DevOps/SRE Engineer · Full Stack · Applied AI",
   "home": {
     "title": "Professional portfolio",
-    "description": "DevOps/SRE engineer based in Mexico City. I own more than 20 CI/CD pipelines, more than 70 microservices in the deployment set and more than 21 pre-production clusters, with infrastructure automation on AWS and Azure.",
-    "ogDescription": "DevOps/SRE engineer based in Mexico City. I own more than 20 CI/CD pipelines, more than 70 microservices in the deployment set and more than 21 pre-production clusters, with infrastructure automation on AWS and Azure.",
-    "ogImageAlt": "Alan Vieyra, professional portfolio"
+    "description": "DevOps/SRE engineer based in . I own more than 20 CI/CD pipelines, more than 70 microservices in the deployment set and more than 21 pre-production clusters, with infrastructure automation on AWS and Azure.",
+    "ogDescription": "DevOps/SRE engineer based in . I own more than 20 CI/CD pipelines, more than 70 microservices in the deployment set and more than 21 pre-production clusters, with infrastructure automation on AWS and Azure.",
+    "ogImageAlt": "Professional Portfolio, professional portfolio"
   },
   "notFound": {
     "title": "Page not found",
