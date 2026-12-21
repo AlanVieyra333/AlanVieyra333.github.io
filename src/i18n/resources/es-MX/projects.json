@@ -7,8 +7,7 @@
       "title": "Currículum profesional en LaTeX",
       "summary": "Genera un currículum en cuatro perfiles, dos idiomas y dos variantes de diseño. Son 16 PDFs en total, todos generados desde una fuente única de verdad, con invariantes verificados en CI y releases publicados por etiqueta.",
       "tags": ["LaTeX", "Make", "GitHub Actions", "MIT"],
-      "linkLabel": "Ver el repositorio",
-      "href": "https://github.com/AlanVieyra333/resume"
+      "linkLabel": "Ver el repositorio"
     },
     "pension-estimator": {
       "title": "Estimador de pensión IMSS (Ley 73)",
@@ -21,12 +20,7 @@
       "title": "Este portafolio",
       "summary": "Sitio bilingüe publicado en GitHub Pages con React, Vite y Tailwind. Todo el contenido vive en los recursos de i18n y se valida contra la misma fuente de verdad que el currículum.",
       "tags": ["React 19", "Vite 8", "Tailwind 4", "i18next"],
-      "linkLabel": "Ver el código",
-      "href": "https://github.com/AlanVieyra333/AlanVieyra333.github.io"
+      "linkLabel": "Ver el código"
     }
-  },
-  "profileLink": {
-    "label": "Ver todos los repositorios en GitHub",
-    "href": "https://github.com/AlanVieyra333"
   }
 }
