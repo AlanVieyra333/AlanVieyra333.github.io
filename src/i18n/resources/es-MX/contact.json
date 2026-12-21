@@ -5,17 +5,5 @@
   "notConfigured": {
     "title": "Los datos de contacto aún no están configurados.",
     "body": "Edita <code>src/config.ts</code> antes de desplegar."
-  },
-  "channels": {
-    "email": {
-      "title": "Envíame un correo",
-      "detail": "Cuéntame del puesto o del proyecto y agendamos una reunión.",
-      "cta": "Abrir en tu cliente de correo"
-    },
-    "whatsapp": {
-      "title": "Escríbeme por WhatsApp",
-      "detail": "¿Tienes alguna inquietud? Conversemos y resolvamos cualquier duda.",
-      "cta": "Abrir conversación en WhatsApp"
-    }
   }
 }
