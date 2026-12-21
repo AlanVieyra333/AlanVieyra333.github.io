@@ -5,17 +5,5 @@
   "notConfigured": {
     "title": "Contact details are not configured yet.",
     "body": "Edit <code>src/config.ts</code> before deploying."
-  },
-  "channels": {
-    "email": {
-      "title": "Send me an email",
-      "detail": "Tell me about the role or the project and let's set up a meeting.",
-      "cta": "Open in your mail client"
-    },
-    "whatsapp": {
-      "title": "Message me on WhatsApp",
-      "detail": "Any questions or concerns? Let's talk and clear up any doubts.",
-      "cta": "Open the WhatsApp conversation"
-    }
   }
 }
