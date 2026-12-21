@@ -1,6 +1,5 @@
 import { Trans, useTranslation } from 'react-i18next';
 import FadeIn from './FadeIn';
-import { IS_CONTACT_CONFIGURED } from '@/config';
 import { CONTACT_CHANNELS } from '@/contactChannels';
 
 /**
@@ -28,21 +27,6 @@ export default function Contact() {
           </p>
         </FadeIn>
 
-        {!IS_CONTACT_CONFIGURED && (
-          <FadeIn delay={100}>
-            <p
-              role="status"
-              className="mt-6 max-w-2xl rounded-card border border-accent-300 bg-accent-100 p-4 text-small text-accent-700"
-            >
-              {t('notConfigured.title')}{' '}
-              <Trans
-                i18nKey="notConfigured.body"
-                ns="contact"
-                components={{ code: <code className="font-mono" /> }}
-              />
-            </p>
-          </FadeIn>
-        )}
 
         <ul className="mt-12 grid gap-6 md:grid-cols-2">
           {CONTACT_CHANNELS.map((channel, index) => {
