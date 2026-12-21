@@ -5,7 +5,6 @@ import {
   OG_IMAGE,
   OG_IMAGE_WIDTH,
   OG_IMAGE_HEIGHT,
-  OWNER_FULL_NAME,
 } from '@/config';
 import {
   SUPPORTED_LOCALES,
@@ -142,17 +141,12 @@ function renderSchema(
           __html: JSON.stringify({
             '@context': 'https://schema.org',
             '@type': 'Person',
-            name: OWNER_FULL_NAME,
             jobTitle: t('ownerRole'),
             url,
             workLocation: { '@type': 'Place', name: 'Ciudad de México, México' },
             description,
             knowsLanguage: ['es-MX', 'en-US'],
             inLanguage: locale,
-            sameAs: [
-              'https://github.com/AlanVieyra333',
-              'https://www.linkedin.com/in/alanvieyra333',
-            ],
           }),
         }}
       />
